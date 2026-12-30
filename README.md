@@ -1,11 +1,16 @@
 # CodeAtlas for Android
 
-[Download CodeAtlas 2.0 for Android](https://github.com/mohitnexus-bytes/CodeAtlas-Android/releases/download/v2.0/CodeAtlas.apk) · Android 8.0 or newer with an updated Android System WebView. This build uses the local development signing key.
+[Download CodeAtlas 2.1 for Android](https://github.com/mohitnexus-bytes/CodeAtlas-Android/releases/download/v2.1/CodeAtlas.apk)
 
-Open the app, paste a public GitHub URL and tap **Analyze**. The phone connects directly to GitHub. No laptop, server setup or API key is required. Search file paths and loaded code, then tap a file to read its source and explore estimated JavaScript and TypeScript import paths and affected files.
+Android 8+ requires an updated Android System WebView. Both builds use the local development signing key.
 
-**Offline use** includes the sample and the last saved repository snapshot. New scans and opening uncached files require internet. GitHub may limit requests or truncate large trees. The app lists up to 20,000 files, previews up to 24 small files and loads additional text files up to 160 KB each on demand, with a total text budget of about 1.5 million characters. Relationships come from relative imports in loaded code and can be incomplete.
+In 2.1, paste a public GitHub URL and tap **Analyze**. The app downloads eligible files directly from GitHub while the workspace is open. Watch the progress count, pause to save data or resume a saved project. Unchanged files are reused by Git blob ID. New files and refreshes require internet. GitHub limits, storage quotas and incomplete trees can limit results.
 
-**Advanced · Connect to server** opens the optional web workspace for full indexing, multi-language analysis and revision comparison. Use a trusted HTTPS server or a private IPv4 address on trusted Wi-Fi.
+- **Files** searches listed paths and loaded text. Open a file for imports, affected files and estimated JS/TS call sites.
+- **Review** lets you select multiple paths, trace the possible impact of a change, inspect branch counts and cycles, and compare file lists across the last two scanned revisions.
+- **Saved** holds bookmarks and recent files. Use the repository dropdown to reopen offline snapshots.
+- **Guide** suggests entry points and frequently imported files.
 
-SHA-256 · 3B148FC8526D63DF9EEA694D45FE1F19AAD9D2EBD20A12DB34E71EC449859B84
+The phone lists up to 20,000 paths and indexes selected text formats up to 160 KB each with a six million character budget. Only loaded code contributes import edges. JS/TS analysis uses TypeScript syntax trees and relative paths. Python support covers simple imports. Runtime behavior, aliases and dynamic dispatch may differ. Advanced server mode remains optional.
+
+SHA-256 · D8C56CCB0CA4E1004602A2A25F0D7A072CBA2E026650E9E335EBAC9D8B4F1386
