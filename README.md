@@ -1,12 +1,12 @@
 # CodeAtlas for Android
 
-[Download CodeAtlas 2.3 for Android](https://github.com/mohitnexus-bytes/CodeAtlas-Android/releases/download/v2.3/CodeAtlas.apk)
+[Download CodeAtlas 2.4 for Android](https://github.com/mohitnexus-bytes/CodeAtlas-Android/releases/download/v2.4/CodeAtlas.apk)
 
 Android 8.0 or newer with an updated Android System WebView. This release uses the same development signing certificate as 2.1.
 
-The 2.3 build keeps the last complete scan and one previous revision. Choose **Resume** in the saved repository list to reopen an unfinished scan, or **Backup** to inspect the previous version. Review selections are specific to a commit. In **Storage and updates**, choose a 6, 12 or 24 million character budget, remove an open snapshot or check GitHub for a release. Larger budgets use more memory. The active index is held in memory.
+CodeAtlas keeps the last complete scan and one previous revision. Choose **Resume** in the saved repository list to reopen an unfinished scan, or **Backup** to inspect the previous version. Review selections are specific to a commit. In **Storage and updates**, choose a 6, 12 or 24 million character budget, remove an open snapshot or check GitHub for a release. Larger budgets use more memory. The active index is held in memory.
 
-Open a source file to explore connections, type-only imports and calls. For modified files with a saved baseline, **Compare versions** shows the first 1,000 lines side by side by line number. An insertion or deletion can make later unchanged lines appear modified. Pause before switching repositories to save the latest scan progress. Root TypeScript and JavaScript configuration aliases and simple shadowed parameters are supported. Dynamic calls and complex module configurations remain estimates.
+Open a source file to explore connections, type-only imports and calls. For modified files with a saved baseline, **Compare versions** aligns insertions and deletions in pages of 100 rows. Very large comparisons may time out. Switching repositories saves completed downloads. A partial scan with no known importers shows unknown impact. Root TypeScript and JavaScript configuration aliases and simple shadowed parameters are supported. Dynamic calls and complex module configurations remain estimates.
 
 The search coverage indicator shows how many eligible files have loaded. Unloaded files can still appear by filename. Opening an additional file in a saved revision preserves a separate in-progress scan. Concurrent reads of one file share a download.
 
@@ -19,4 +19,5 @@ Paste a public GitHub URL and tap **Analyze**. The app downloads eligible files 
 
 The phone lists up to 20,000 paths and indexes selected text formats up to 160 KB each with a default six million character budget. Only loaded code contributes import edges. JS/TS analysis uses TypeScript syntax trees and relative paths. Python support covers simple imports. Runtime behavior, aliases and dynamic dispatch may differ. Advanced server mode remains optional.
 
-SHA-256 · E4C78FAC9B61E159B959D31216CEE6809743CC7EA7B8BC64C09BBB7FF62CD80D
+SHA-256 · E3CF3E16DA627C4FF887B6F743D6E581479C990E18595725B0A2EE00F613AA92
+
