@@ -6,7 +6,7 @@ Android 8.0 or newer with an updated Android System WebView. This release uses t
 
 The 2.3 build keeps the last complete scan and one previous revision. Choose **Resume** in the saved repository list to reopen an unfinished scan, or **Backup** to inspect the previous version. Review selections are specific to a commit. In **Storage and updates**, choose a 6, 12 or 24 million character budget, remove an open snapshot or check GitHub for a release. Larger budgets use more memory. The active index is held in memory.
 
-Open a source file to explore connections, type-only imports and calls. For modified files with a saved baseline, **Compare versions** aligns inserted and deleted lines and shows 100 rows at a time. Large comparisons may stop before alignment to keep the interface responsive. Root TypeScript and JavaScript configuration aliases and simple shadowed parameters are supported. Dynamic calls and complex module configurations remain estimates.
+Open a source file to explore connections, type-only imports and calls. For modified files with a saved baseline, **Compare versions** shows the first 1,000 lines side by side by line number. An insertion or deletion can make later unchanged lines appear modified. Pause before switching repositories to save the latest scan progress. Root TypeScript and JavaScript configuration aliases and simple shadowed parameters are supported. Dynamic calls and complex module configurations remain estimates.
 
 The search coverage indicator shows how many eligible files have loaded. Unloaded files can still appear by filename. Opening an additional file in a saved revision preserves a separate in-progress scan. Concurrent reads of one file share a download.
 
